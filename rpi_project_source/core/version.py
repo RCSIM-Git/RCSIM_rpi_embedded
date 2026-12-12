@@ -3,4 +3,4 @@
 EN: Exposes the RCSIM application version for Raspberry Pi.
 """
 
-APP_VERSION = "1.4.12"
+APP_VERSION = "1.4.13"
